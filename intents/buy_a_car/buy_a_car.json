@@ -1,0 +1,10 @@
+{
+  "name": "0a7721eb-ea72-461f-9b7a-e765baa3c9a3",
+  "displayName": "buy_a_car",
+  "parameters": [ {
+    "id": "geo-city",
+    "entityType": "@sys.geo-city"
+  } ],
+  "priority": 500000,
+  "numTrainingPhrases": 21
+}
